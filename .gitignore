@@ -10,6 +10,8 @@
 *.tflite
 *.bin
 
+demo
+*.zip
 # Python 缓存
 __pycache__/
 *.py[cod]
@@ -20,6 +22,7 @@ venv/
 
 # 数据集与大体积分发包（保留在本地，不入库）
 datasets/
+科研/论文/博士毕业论文_曹希彧.pdf
 *.tar
 *.tar.gz
 *.tgz
